@@ -1,0 +1,8 @@
+{
+  "name": "blue-ocean-radar",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install",
+  "nodeVersion": "26.x"
+}
